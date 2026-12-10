@@ -37,7 +37,7 @@ This is an Obsidian vault containing worldbuilding materials for a tabletop RPG 
   - `Игроки/` - Player characters (Агнейр, Эрр'Кин, Дракх'Мегас, Софина и Соннет, Громгайр, Кассиан)
   - `НПС/` - NPCs from gods to villagers
   - `Ведьмы/` - 18 witches anchored to concepts
-  - `Демоны/` - 18 individual demons + subfolders Дом Ра, Семья Венрас
+  - `Демоны/` - 18 individual demons + subfolders Дом Ра, Семья Венрас, Род Кин (Err'Kin's clan: everything about it in `Род Кин.md`)
   - `Демоническая база легиона/` - Legion base "Яркий серпентарий" in the Rift
   - `Расы/` - 11 races (Еналы, Мелеефаты, Айни, etc.)
   - `Мифы/` - Mythology collections
