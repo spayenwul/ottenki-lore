@@ -1,0 +1,532 @@
+{
+ "name": "Сеттар'Тальм",
+ "stage": 5,
+ "raceId": "krovavye",
+ "description": "Хозяин Холодной печи, глава дома Тальм на девятом этаже Устья (Печи). Кровавый демон пяти пар, ~640 лет, Воевода в Долине Смерти. Двести пятьдесят лет назад, когда отец стёрся на Полях, а дом бежал, остался один со своими хранителями и с тех пор не поднимался выше Печей. Медленный, мрачный, садится ниже гостя, боится огня на огненном этаже. Особая младшая руна — Вэсх (Уныние). Достоинство Хаоса (3), предложение: сдвиг камня в своих чертогах раз в сутки. Карточка: Персонажи/Демоны/Дом Тальм/Сеттар'Тальм.md. Предложение свода 24.12.2026.",
+ "stats": {
+  "strength": 65,
+  "dexterity": 70,
+  "endurance": 100,
+  "adaptation": 95,
+  "control": 105,
+  "assessment": 120
+ },
+ "elderRunes": [
+  {
+   "name": "Декар",
+   "level": 10,
+   "cognition": 9,
+   "milestones": {
+    "5": {},
+    "8": {},
+    "10": {}
+   }
+  },
+  {
+   "name": "Трейг",
+   "level": 10,
+   "cognition": 7,
+   "milestones": {
+    "5": {},
+    "8": {},
+    "10": {}
+   }
+  },
+  {
+   "name": "Грог",
+   "level": 10,
+   "cognition": 6,
+   "milestones": {
+    "5": {},
+    "8": {},
+    "10": {}
+   }
+  },
+  {
+   "name": "Тхаа",
+   "level": 10,
+   "cognition": 6,
+   "milestones": {
+    "5": {},
+    "8": {},
+    "10": {}
+   }
+  },
+  {
+   "name": "Срогх",
+   "level": 10,
+   "cognition": 4,
+   "milestones": {
+    "5": {},
+    "8": {},
+    "10": {}
+   }
+  }
+ ],
+ "middleRunes": [
+  {
+   "name": "Бейл",
+   "level": 9,
+   "cognition": 8,
+   "milestones": {
+    "5": {},
+    "8": {},
+    "10": {}
+   }
+  },
+  {
+   "name": "Крод",
+   "level": 8,
+   "cognition": 7,
+   "milestones": {
+    "5": {},
+    "8": {},
+    "10": {}
+   }
+  },
+  {
+   "name": "Дарт",
+   "level": 7,
+   "cognition": 6,
+   "milestones": {
+    "5": {},
+    "8": {},
+    "10": {}
+   }
+  },
+  {
+   "name": "Шейр",
+   "level": 6,
+   "cognition": 5,
+   "milestones": {
+    "5": {},
+    "8": {},
+    "10": {}
+   }
+  },
+  {
+   "name": "Грайф",
+   "level": 6,
+   "cognition": 4,
+   "milestones": {
+    "5": {},
+    "8": {},
+    "10": {}
+   }
+  },
+  {
+   "name": "Скайг",
+   "level": 5,
+   "cognition": 3,
+   "milestones": {
+    "5": {},
+    "8": {},
+    "10": {}
+   }
+  }
+ ],
+ "virtues": [
+  {
+   "name": "Кровяные ходы",
+   "level": 3,
+   "sourceRune": "Декар",
+   "selectedStats": [
+    "control",
+    "worldResistance"
+   ],
+   "description": "Кровью пишет вдоль коридора строки, которые продолжают защиту ядра: в полосе шириной в два-три шага чертоги Холодной тянутся дальше, и демон в ней не истирается. Чувствует всё, что ступает на письмо. Контроль ведёт строку, Сопротивление миру держит её против стирания."
+  },
+  {
+   "name": "Порода",
+   "level": 3,
+   "sourceRune": "Трейг",
+   "selectedStats": [
+    "control",
+    "integration"
+   ],
+   "description": "Правит, как густота глубины оседает в живом теле: человек оседает без вспухания, не задыхается и не слепнет в жаре; останавливает вспухание у поднятого слишком быстро. Только плоть — форму души не видит. Контроль ведёт руку, Интеграция — его кровь в чужих жилах."
+  },
+  {
+   "name": "Хозяйская тяжесть",
+   "level": 2,
+   "sourceRune": "Грог",
+   "selectedStats": [
+    "control",
+    "assessment"
+   ],
+   "description": "В своих чертогах давит волей: подмастерья слушаются раньше слова, у задумавшего дурное тяжелеют руки; под Вэсх нападающие теряют, зачем шли. За пределами чертогов и ходов — вполовину."
+  },
+  {
+   "name": "Босиком",
+   "level": 1,
+   "sourceRune": "Тхаа",
+   "selectedStats": [
+    "assessment"
+   ],
+   "description": "Через камень под босой ногой слышит Печи: шаги в своих чертогах, стадо пеплоедов, тягу за час, огневой ветер за два-три часа."
+  }
+ ],
+ "flaws": [
+  {
+   "name": "Тяжёл на подъём",
+   "level": 3,
+   "sourceRune": "Срогх",
+   "selectedStats": [
+    "adaptation",
+    "energyEfficiency"
+   ],
+   "description": "Уныние как вес: новое начинает с опозданием, в спешке действует поздно, после боя днями сидит у губ деда. Каждое заклинание с Вэсх оставляет уныние и на нём — на час не хочет ничего, даже выиграть."
+  }
+ ],
+ "milestoneVirtues": [
+  {
+   "name": "Слово на камне",
+   "level": 2,
+   "sourceRune": "Декар",
+   "milestoneSlot": 5,
+   "selectedStats": [
+    "control",
+    "energyEfficiency"
+   ],
+   "motherName": "Кровяные ходы",
+   "description": "Письмо-ловушка: перед тем, кто не носит Печного знака, смыкается стена загустевшей крови, ноги вязнут, ход за спиной закрывается."
+  },
+  {
+   "name": "Чужие строки",
+   "level": 2,
+   "sourceRune": "Декар",
+   "milestoneSlot": 8,
+   "selectedStats": [
+    "assessment",
+    "control"
+   ],
+   "motherName": "Кровяные ходы",
+   "description": "Читает строки Дедов и латает их там, где их проел сверлун или выжег огневой ветер. Переписать Уложение не может никто; залатать — он лучше всех в Устье."
+  },
+  {
+   "name": "Отвес",
+   "level": 2,
+   "sourceRune": "Крод",
+   "milestoneSlot": 5,
+   "selectedStats": [
+    "control",
+    "endurance"
+   ],
+   "motherName": "Кровяные ходы",
+   "description": "Кровь застывает прямым брусом: мост через печной провал, подпорка под осевший свод."
+  },
+  {
+   "name": "Дыхание печи",
+   "level": 2,
+   "sourceRune": "Бейл",
+   "milestoneSlot": 5,
+   "selectedStats": [
+    "integration",
+    "endurance"
+   ],
+   "motherName": "Порода",
+   "description": "Выдох, который лечит; в густом воздухе Печей затягивает то, что наверху не затянулось бы."
+  },
+  {
+   "name": "Переливание",
+   "level": 2,
+   "sourceRune": "Бейл",
+   "milestoneSlot": 8,
+   "selectedStats": [
+    "control",
+    "energyEfficiency"
+   ],
+   "motherName": "Порода",
+   "description": "Вливает тяжёлую кровь в умирающего человека, и тело принимает густоту: человек живёт — и с этой минуты осел навсегда."
+  },
+  {
+   "name": "Подгонка",
+   "level": 2,
+   "sourceRune": "Трейг",
+   "milestoneSlot": 5,
+   "selectedStats": [
+    "adaptation",
+    "integration"
+   ],
+   "motherName": "Порода",
+   "description": "На сцену делится с тем, кого держит за руку, своей мгновенной адаптацией: жар и густота Печей не давят."
+  },
+  {
+   "name": "Не сдвинуть",
+   "level": 2,
+   "sourceRune": "Грог",
+   "milestoneSlot": 5,
+   "selectedStats": [
+    "adaptation",
+    "control"
+   ],
+   "motherName": "Хозяйская тяжесть",
+   "description": "Его волю не берут ни внушение, ни песня чужого хранителя, ни зов Дедов."
+  },
+  {
+   "name": "Трепет",
+   "level": 2,
+   "sourceRune": "Дарт",
+   "milestoneSlot": 5,
+   "selectedStats": [
+    "control",
+    "worldResistance"
+   ],
+   "motherName": "Хозяйская тяжесть",
+   "description": "Рядом с ним живым не по себе, как у края провала: страх смерти в теле, без слов."
+  },
+  {
+   "name": "Пить печь",
+   "level": 2,
+   "sourceRune": "Тхаа",
+   "milestoneSlot": 5,
+   "selectedStats": [
+    "integration",
+    "energyEfficiency"
+   ],
+   "motherName": "Босиком",
+   "description": "Кожей пьёт густое Творение вокруг; отчасти обходит расовое медленное усвоение — и потому не может уйти с Печей туда, где жиже."
+  },
+  {
+   "name": "Тяга",
+   "level": 2,
+   "sourceRune": "Шейр",
+   "milestoneSlot": 5,
+   "selectedStats": [
+    "assessment",
+    "control"
+   ],
+   "motherName": "Босиком",
+   "description": "Знает, куда пойдёт тяга, и может на минуты отвести её от зала или кровяного хода."
+  }
+ ],
+ "spells": [
+  {
+   "name": "Ход",
+   "baseDz": 5,
+   "castTime": "2,5 с",
+   "duration": "месяц без обновления",
+   "distance": "вдоль стены, ~300 шагов за раз",
+   "description": "Кровяной ход: чертоги ядра тянутся полосой в два-три шага вдоль стены; демон в полосе не истирается.",
+   "runes": [
+    {
+     "name": "Декар",
+     "type": "elder",
+     "effectDescription": "письмо как источник постоянной силы",
+     "isAppendage": false
+    },
+    {
+     "name": "Кровь",
+     "type": "blood",
+     "effectDescription": "кровь хозяина — чернила хода",
+     "isAppendage": true
+    },
+    {
+     "name": "Нерт",
+     "type": "minor",
+     "effectDescription": "срастить письмо с чертогами ядра",
+     "isAppendage": true
+    },
+    {
+     "name": "Кхе",
+     "type": "minor",
+     "effectDescription": "держится месяц",
+     "isAppendage": true
+    }
+   ]
+  },
+  {
+   "name": "Слово на камне",
+   "baseDz": 5,
+   "castTime": "2,5 с",
+   "duration": "пока цела строка",
+   "distance": "строка на ходу",
+   "description": "Ловушка в письме: на того, кто не носит Печного знака, смыкается стена загустевшей крови.",
+   "runes": [
+    {
+     "name": "Декар",
+     "type": "elder",
+     "effectDescription": "строка-условие",
+     "isAppendage": false
+    },
+    {
+     "name": "Кровь",
+     "type": "blood",
+     "effectDescription": "кровь застывает стеной",
+     "isAppendage": true
+    },
+    {
+     "name": "Ирмк",
+     "type": "minor",
+     "effectDescription": "срабатывает с задержкой, на проходящем",
+     "isAppendage": true
+    },
+    {
+     "name": "Оргт",
+     "type": "minor",
+     "effectDescription": "глухая стена",
+     "isAppendage": true
+    }
+   ]
+  },
+  {
+   "name": "Опустить руки",
+   "baseDz": 5,
+   "castTime": "2,5 с",
+   "duration": "сцена",
+   "distance": "его зал",
+   "description": "Все, кто идёт против него в его зале, теряют, зачем шли: садятся, опускают оружие. На час уныние и на нём самом.",
+   "runes": [
+    {
+     "name": "Грог",
+     "type": "elder",
+     "effectDescription": "давление воли хозяина",
+     "isAppendage": false
+    },
+    {
+     "name": "Вэсх",
+     "type": "minor",
+     "effectDescription": "уныние: цель теряет цель",
+     "isAppendage": true
+    },
+    {
+     "name": "Кхо",
+     "type": "minor",
+     "effectDescription": "форма — весь зал",
+     "isAppendage": true
+    }
+   ]
+  },
+  {
+   "name": "Переливание",
+   "baseDz": 6,
+   "castTime": "3 с",
+   "duration": "навсегда",
+   "distance": "касание",
+   "description": "Тяжёлая кровь в умирающего человека: живёт, но осел — подняться уже не сможет.",
+   "runes": [
+    {
+     "name": "Бейл",
+     "type": "middle",
+     "effectDescription": "жизнь и рост",
+     "isAppendage": false
+    },
+    {
+     "name": "Трейг",
+     "type": "elder",
+     "effectDescription": "тело принимает густоту",
+     "isAppendage": true
+    },
+    {
+     "name": "Кровь",
+     "type": "blood",
+     "effectDescription": "тяжёлая кровь хозяина",
+     "isAppendage": true
+    },
+    {
+     "name": "Агрн",
+     "type": "minor",
+     "effectDescription": "впитать густоту вокруг",
+     "isAppendage": true
+    }
+   ]
+  },
+  {
+   "name": "Отвести тягу",
+   "baseDz": 5,
+   "castTime": "2,5 с",
+   "duration": "минуты",
+   "distance": "зал или ход",
+   "description": "Огневой ветер уходит мимо зала или хода.",
+   "runes": [
+    {
+     "name": "Шейр",
+     "type": "middle",
+     "effectDescription": "воздух и тяга",
+     "isAppendage": false
+    },
+    {
+     "name": "Зхар",
+     "type": "minor",
+     "effectDescription": "отталкивание",
+     "isAppendage": true
+    },
+    {
+     "name": "Эрк",
+     "type": "minor",
+     "effectDescription": "обойти: кровь хода не касается огня",
+     "isAppendage": true
+    },
+    {
+     "name": "Кхо",
+     "type": "minor",
+     "effectDescription": "форма потока",
+     "isAppendage": true
+    }
+   ]
+  },
+  {
+   "name": "Пепел",
+   "baseDz": 5,
+   "castTime": "2,5 с",
+   "duration": "мгновенно",
+   "distance": "касание",
+   "description": "Плоть распадается в пепел. Познание Срогх 4: руна берёт больше, чем он хотел; применяет, когда иначе нельзя.",
+   "runes": [
+    {
+     "name": "Срогх",
+     "type": "elder",
+     "effectDescription": "распад",
+     "isAppendage": false
+    },
+    {
+     "name": "Акш",
+     "type": "minor",
+     "effectDescription": "проникновение",
+     "isAppendage": true
+    },
+    {
+     "name": "Хорд",
+     "type": "minor",
+     "effectDescription": "+20 % к силе",
+     "isAppendage": true
+    }
+   ]
+  }
+ ],
+ "ordoIgnis": false,
+ "skills": [],
+ "artifacts": [],
+ "customSections": [],
+ "customEquipmentSections": [],
+ "breakthroughs": [
+  {
+   "toStage": 2,
+   "runeName": "Трейг",
+   "runeLevel": 10,
+   "reserveGained": 15000,
+   "cost": 15000
+  },
+  {
+   "toStage": 3,
+   "runeName": "Грог",
+   "runeLevel": 10,
+   "reserveGained": 15000,
+   "cost": 15000
+  },
+  {
+   "toStage": 4,
+   "runeName": "Тхаа",
+   "runeLevel": 10,
+   "reserveGained": 15000,
+   "cost": 15000
+  },
+  {
+   "toStage": 5,
+   "runeName": "Срогх",
+   "runeLevel": 10,
+   "reserveGained": 15000,
+   "cost": 15000
+  }
+ ]
+}
