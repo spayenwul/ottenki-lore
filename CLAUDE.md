@@ -26,6 +26,8 @@ This is an Obsidian vault containing worldbuilding materials for a tabletop RPG 
 
 - **`docs/`** - Technical materials (non-lore): generator specs and Python tools
 
+- **`0 Obsolete/`** - Archive of outdated material (since 28.12.2026): master's answers and prep for already-played games, simulation runs, superseded versions, raw dumps. Paths inside mirror the original ones (`Сюжет/Сессии/X.md` → `0 Obsolete/Сюжет/Сессии/X.md`). Not canon — the canon lives in session records, cards and summaries; `0 Obsolete/TL;DR.md` lists every archived file, why it was archived and where its canon went. When a prep or answer has been played and its canon is recorded, move it here (with links rewritten) instead of leaving it in the live folders
+
 - **`Игромеханика/`** - Game mechanics:
   - `Ритуалистика фулл.md` - Full ritual system
   - `Владыки.md` - Demon lords
